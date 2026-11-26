@@ -298,7 +298,7 @@ Docling and Docling MCP is hosted as a project in the [LF AI & Data Foundation](
 **IBM ❤️ Open Source AI**: The project was started by the AI for knowledge team at IBM Research Zurich.
 
 [docling_document]: https://docling-project.github.io/docling/concepts/docling_document/
-[integrations]: https://docling-project.github.io/docling-mcp/integrations/
+[integrations]: docs/integrations/README.md
 
 <!-- MCP registry ownership marker (proves this PyPI package maps to the server name). -->
 <!-- mcp-name: io.github.docling-project/docling-mcp -->
